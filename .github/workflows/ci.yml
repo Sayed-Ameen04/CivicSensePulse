@@ -24,4 +24,3 @@ jobs:
       - name: Check no raw CSVs or PII in repo
         run: |
           ! git ls-files | grep -E '^data/raw/.*\.csv$'
-

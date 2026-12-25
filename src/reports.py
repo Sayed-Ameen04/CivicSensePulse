@@ -363,7 +363,6 @@ def generate_findings_report(
         raise ValueError(
             f"Cannot generate findings report. Missing subdivisions: {missing}"
         )
-    
     umred = ns_sub_df.loc[ns_sub_df["subdivision_key"] == "UMRED"].iloc[0]
     katol = ns_sub_df.loc[ns_sub_df["subdivision_key"] == "KATOL"].iloc[0]
     saoner = ns_sub_df.loc[ns_sub_df["subdivision_key"] == "SAONER"].iloc[0]

@@ -2,9 +2,9 @@
 
 
 
-\*\*Reporting period:\*\* November 2025 – October 2026  
+\*\*Reporting period:\*\* November 2025 – October 2026
 
-\*\*Database:\*\* `data/duckdb/civicpulse.duckdb`  
+\*\*Database:\*\* `data/duckdb/civicpulse.duckdb`
 
 \*\*Source table:\*\* `fact\_complaints`
 
@@ -196,13 +196,11 @@ WITH monthly AS (
 
 &#x20;   SELECT
 
-&#x20;      
-
-
+&#x20;
 ## Execution verification record
 
-**Verification date:** 22 December 2026  
-**Database tested:** `data/duckdb/civicpulse.duckdb`  
+**Verification date:** 22 December 2026
+**Database tested:** `data/duckdb/civicpulse.duckdb`
 **Execution result:** All three queries executed successfully.
 
 | Review figure | Actual result | Status |
@@ -211,6 +209,6 @@ WITH monthly AS (
 | Period gap | 9.23h and 13.61h | Reproduced |
 | Largest monthly gap | July 2026; 21.17h rural-standard; 3.06h urban; 18.10h gap | Reproduced |
 
-**Technical verification:** Complete.  
-**Formal client agreement:** Still pending written confirmation or review minutes.  
+**Technical verification:** Complete.
+**Formal client agreement:** Still pending written confirmation or review minutes.
 **Client reviewer:** Not yet recorded.
